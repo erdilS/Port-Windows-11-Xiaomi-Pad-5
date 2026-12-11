@@ -22,7 +22,7 @@
 | 🧭 Sensors             |                                                 | ✅            |
 | 🔦 Flashlight          | Partial                                         | ⚠️            |
 | 💽 Virtualization      | Only WSL 1                                      | ❌            |
-| 📷 Camera              | Working, but image quality is currently below Android quality; requires [additional setup](Additional-materials-en.md#camera-drivers) | ⚠️            |
+| 📷 Camera              | Rear camera working (some focusing problems). Front camera too dark | ⚠️            |
 
 
 # Detailed status
@@ -117,4 +117,4 @@
 | Feature                | Notes                                       | Status         |
 |------------------------|---------------------------------------------|----------------|
 | 🔦 Flashlight          | Accessible only from the Windows Camera app | ⚠️            |
-| 📸 Camera flash        |                                             | ❌            |
+| 📸 Camera flash        |                                             | ✅            |
