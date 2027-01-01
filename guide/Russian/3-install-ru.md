@@ -11,11 +11,11 @@
   
 - [```Windows ARM ESD```](https://arkt-7.github.io/woawin/)
     
-- [```Драйвера & Образ UEFI```](https://github.com/remtrik-stuff/MiPad5-Windows-Releases/releases)
+- [```Драйверы & Образ UEFI```](https://github.com/remtrik-stuff/MiPad5-Windows-Releases/releases)
 
 
 
-### Выполните msc
+### Запустите msc
 > Скрипт может попросить вас запустить его еще раз. В таком случае выполните эту же команду заново.
 ```cmd
 adb shell msc
