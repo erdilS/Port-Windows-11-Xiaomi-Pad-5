@@ -9,7 +9,7 @@
 
 -  ```Мозг```
 
-- ```ПК/Ноутбук c Windows 10(или выше)```
+- ```ПК/Ноутбук с Windows 10(или выше)```
 
 - [```Модифицированный образ recovery```](https://github.com/ArKT-7/twrp_device_xiaomi_nabu/releases/tag/mod-win)
 
@@ -90,7 +90,7 @@ adb shell partition $
   <summary><strong>Нажмите здесь, чтобы перейти к способу 2</strong></summary>  
 
 #### Размонтируйте раздел userdata
-> Если после выполнения следующей команды вы получили ошибку, проигнорируете её
+> Если после выполнения следующей команды вы получили ошибку, проигнорируйте её
 ```cmd
 adb shell umount /dev/block/by-name/userdata
 ``` 
