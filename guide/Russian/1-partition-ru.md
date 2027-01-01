@@ -9,7 +9,7 @@
 
 -  ```Мозг```
 
-- ```ПК/Ноутбук c Windows 10(или выше)```
+- ```ПК/Ноутбук с Windows 10(или выше)```
 
 - [```Модифицированный образ recovery```](https://github.com/ArKT-7/twrp_device_xiaomi_nabu/releases/tag/mod-win)
 
@@ -41,7 +41,7 @@ winget install Google.PlatformTools
 adb reboot bootloader
 ```
 > [!NOTE]
-> Если ваше устройство не определяется в fastboot или recovery, вам необходимо установить драйверы USB с помощью [этого](troubleshooting-ru.md#device-is-not-recognized-in-fastboot-or-recovery) гайда.
+> Если ваше устройство не определяется в fastboot или recovery, вам необходимо установить драйверы USB с помощью [этого](troubleshooting-ru.md#device-not-recognized-ru) гайда.
 
 
 ### Загрузка в модифицированный recovery
@@ -73,7 +73,7 @@ adb shell "dd if=/dev/block/platform/soc/1d84000.ufshc/by-name/boot$(getprop ro.
 
 > Замените **$** на объём памяти, который вы хотите выделить для Windows (не добавляйте ГБ, просто напишите число)
 > 
-> Скрипт может попросить вас запустить его еще раз. В таком случае, выполните эту же команду заново.
+> Скрипт может попросить вас запустить его еще раз. В таком случае выполните эту же команду заново.
 ```cmd
 adb shell partition $
 ```
@@ -90,7 +90,7 @@ adb shell partition $
   <summary><strong>Нажмите здесь, чтобы перейти к способу 2</strong></summary>  
 
 #### Размонтируйте раздел userdata
-> Если после выполнения следующей команды вы получили ошибку, проигнорируете её
+> Если после выполнения следующей команды вы получили ошибку, проигнорируйте её
 ```cmd
 adb shell umount /dev/block/by-name/userdata
 ``` 
@@ -170,7 +170,7 @@ adb shell fixgpt
 #### Перезагрузите свое устройство
 > Для проверки, запускается ли Android
 >
-> Если нет, перезагрузите устройство в режим **recovery** и **выполните сброс до заводских настроек**
+> Если нет, перезагрузите устройство в режим **recovery** и **выполните сброс к заводским настройкам**
 ```cmd
 adb reboot
 ```

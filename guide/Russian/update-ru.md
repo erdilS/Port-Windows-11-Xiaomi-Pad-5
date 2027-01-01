@@ -33,7 +33,7 @@ adb shell msc
 > [!NOTE]
 > Вы можете пропустить этот шаг, если у WINNABU уже есть назначенная буква
 
-> Запустите **DriveLetterAssigner** и нажмите **`Assign Drive Letter X to Windows Volume Only`** чтобы автоматически назначить букву **X** для **WINNABU**
+> Запустите **DriveLetterAssigner** и нажмите **`Assign Drive Letter X to Windows Volume Only`**, чтобы автоматически назначить букву **X** для **WINNABU**
 
 ### Установка драйверов 
 > [!Note]

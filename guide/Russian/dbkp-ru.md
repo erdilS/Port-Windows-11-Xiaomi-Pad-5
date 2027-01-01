@@ -44,14 +44,14 @@
 - [.fd файл](https://github.com/erdilS/Port-Windows-11-Xiaomi-Pad-5/releases/download/Files/nabu.fd)
 
 ### Открытие CMD от имени администратора
-> Откройте командную строку от имени **администратора**, затем выполните приведенную ниже команду, заменив `путь\к\platform-tools` на фактический путь к папке с платформенными инструментами, например **C:\platform-tools**.
+> Откройте командную строку от имени **администратора**, затем выполните приведенную ниже команду, заменив `путь\к\platform-tools` на фактический путь к папке platform-tools, например **C:\platform-tools**.
 >
 > Не закрывайте это окно. Оно понадобится вам на протяжении всего руководства.
 ```cmd
 cd путь\к\platform-tools
 ```
 
-### Загрузите модифицированное recovery
+### Загрузитесь в модифицированный recovery
 > В режиме fastboot  замените `путь\к\файлу\recovery.img` на фактический путь к файлу recovery.img
 ```cmd
 fastboot boot путь\к\файлу\recovery.img
@@ -88,7 +88,7 @@ DualBootKernelPatcher\bin\Windows\DualBootKernelPatcher-x86_64.exe kernel nabu.f
 magiskboot repack boot.img
 ```
 
-### Перезагрузка в режиме fastboot
+### Перезагрузка в режим fastboot
 ```cmd
 adb reboot bootloader
 ```

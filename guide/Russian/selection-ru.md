@@ -15,7 +15,7 @@
 
 <div align="center">
 
-| **Установите Windows вручную**                                                                       | **Установка Windows без ПК (wininstaller)**                                                 |
+| **Установка Windows вручную**                                                                       | **Установка Windows без ПК (wininstaller)**                                                 |
 |----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
 | <p align="center"><a href="1-partition-ru.md"><img src="https://raw.githubusercontent.com/erdilS/Port-Windows-11-Xiaomi-Pad-5/main/nabu.png" width="280"></a></p> | <p align="center"><a href="https://github.com/Kumar-Jy/Windows-in-NABU-Without-PC/blob/main/guide/Russian/Installation-ru.md"><img src="https://raw.githubusercontent.com/erdilS/Port-Windows-11-Xiaomi-Pad-5/main/nabu.png" width="280"></a></p> |
 | - Сложнее и дольше | - Легко и быстро |

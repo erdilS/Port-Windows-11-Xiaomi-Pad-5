@@ -14,12 +14,12 @@
 
 - [```Android platform-tools```](troubleshooting-ru.md#adb-fastboot-not-recognized-ru)
 
-- [```Образ рекавери```](https://github.com/ArKT-7/twrp_device_xiaomi_nabu/releases/tag/mod-win)
+- [```Образ recovery```](https://github.com/ArKT-7/twrp_device_xiaomi_nabu/releases/tag/mod-win)
 
 - [```Образ UEFI с отключённым Secure Boot```](https://github.com/remtrik-stuff/MiPad5-Windows-Releases/releases/download/2611.21/XiaomiPad5.UEFI-v2611.21_nSB.img)
 
 ## Плюсы и минусы SecureBoot
-> По умолчанию, SecureBoot включен в этом гайде
+> По умолчанию SecureBoot включен в этом гайде
 
 ##### Плюсы и минусы SecureBoot
 - [x] Отсутствие водяного знака на рабочем столе
@@ -38,7 +38,7 @@
 #### Создайте резервную копию рутированного boot-образа.
 > Она вам понадобится для возврата к Android, но вы можете пропустить этот шаг, если уже создали резервную копию.
 
-Используйте функцию `РЕЗЕРВНОЕ КОПИРОВАНИЕ BOOT ОБРАЗА` в приложении WOA Helper или загрузитесь в модифицированное recovery и выполните команду
+Используйте функцию `РЕЗЕРВНОЕ КОПИРОВАНИЕ BOOT ОБРАЗА` в приложении WOA Helper или загрузитесь в модифицированный recovery и выполните команду
 
 > [!NOTE]
 > Выполните эту команду в **командной строке (CMD)**. В PowerShell она не работает.
@@ -53,13 +53,13 @@ fastboot boot путь\к\recovery.img
 ```
 
 #### Активируйте режим mass storage
-> После того как Xiaomi Pad 5 загрузится в модифицированный recovery выполните команду
+> После того как Xiaomi Pad 5 загрузится в модифицированный recovery, выполните команду
 ```cmd
 adb shell msc
 ```
 
 #### Запустите диспетчер дисков Windows
-> Как только Xiaomi Pad 5 будет обнаружен как диск выполните команду
+> Как только Xiaomi Pad 5 будет обнаружен как диск, выполните команду
 ```cmd
 diskpart
 ```
@@ -87,7 +87,7 @@ bcdedit /store Y:\EFI\Microsoft\BOOT\BCD /set "{default}" testsigning on
 ```
 
 #### Удаление SiPolicy
-> Предполагая, что вы отключаете SecureBoot на уже установленной системе, вам нужно удалить этот файл, иначе система не загрузится
+> Если вы отключаете SecureBoot на уже установленной системе, вам нужно удалить этот файл, иначе система не загрузится
 ```cmd
 del Y:\EFI\Microsoft\Boot\SiPolicy.p7b
 ```

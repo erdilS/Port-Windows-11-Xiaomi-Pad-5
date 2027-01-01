@@ -25,7 +25,7 @@ fastboot boot путь\к\recovery.img
 
 ### Прошивка magisk 
 - Скачайте [`magisk.apk`](https://github.com/topjohnwu/Magisk/releases/latest) на ваш ПК/Ноутбук
-> Замените `путь\к\magisk.apk` на актуальный путь к magisk.apk
+> Замените `путь\к\magisk.apk` на фактический путь к magisk.apk
 ```cmd
 adb push путь\к\magisk.apk /tmp/magisk.zip
 adb shell twrp install /tmp/magisk.zip
