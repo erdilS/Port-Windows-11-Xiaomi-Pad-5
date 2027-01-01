@@ -22,7 +22,7 @@
 | 🧭 Sensors             |                                                 | ✅            |
 | 🔦 Flashlight          | Partial                                         | ⚠️            |
 | 💽 Virtualization      | Only WSL 1                                      | ❌            |
-| 📷 Camera              | Rear camera working (some focusing problems). Front camera too dark | ⚠️            |
+| 📷 Camera              |  | ✅            |
 
 
 # Detailed status
