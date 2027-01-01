@@ -15,7 +15,7 @@
 
 #### Перезагрузка в fastboot
 - Загрузите NABU в режим **fastboot**, удерживая нажатой кнопку **`уменьшения громкости`** во время перезагрузки при подключенном USB-кабеле
-- Или, если у вас включена отладка по USB, выполните приведённую ниже команду при загрузке Android.
+- Или, если у вас включена отладка по USB, выполните приведённую ниже команду, когда Android загружен.
 ```cmd
 adb reboot bootloader
 ```
@@ -33,7 +33,7 @@ adb reboot bootloader
 - [```Модифицированный образ recovery```](https://github.com/ArKT-7/twrp_device_xiaomi_nabu/releases/tag/mod-win) 
 
 #### Загрузка в модифицированный recovery
-> Замените ```путь\к\recovery.img``` на физический путь к recovery.img
+> Замените ```путь\к\recovery.img``` на фактический путь к recovery.img
 ```cmd
 fastboot boot путь\к\recovery.img
 ```
@@ -62,7 +62,7 @@ adb reboot
 - [```gpt_both0.bin```](https://github.com/erdilS/Port-Windows-11-Xiaomi-Pad-5/releases/download/Files/gpt_both0.bin) 
 
 ### Восстановление таблицы разделов   
-> Замените ```путь\к\gpt_both0.bin``` на физический путь к gpt_both0.bin
+> Замените ```путь\к\gpt_both0.bin``` на фактический путь к gpt_both0.bin
 ```cmd
 fastboot flash partition:0 путь\к\gpt_both0.bin
 ```

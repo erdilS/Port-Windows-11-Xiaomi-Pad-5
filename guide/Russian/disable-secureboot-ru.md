@@ -87,7 +87,7 @@ bcdedit /store Y:\EFI\Microsoft\BOOT\BCD /set "{default}" testsigning on
 ```
 
 #### Удаление SiPolicy
-> Предполагая, что вы отключаете SecureBoot на уже установленной системе, вам нужно удалить этот файл, иначе система не загрузится
+> Если вы отключаете SecureBoot на уже установленной системе, вам нужно удалить этот файл, иначе система не загрузится
 ```cmd
 del Y:\EFI\Microsoft\Boot\SiPolicy.p7b
 ```

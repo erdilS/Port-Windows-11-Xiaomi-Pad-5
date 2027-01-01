@@ -55,7 +55,7 @@ pkg install tsu
 ```cmd
 pkg install parted
 ```
-- Запустите нижнюю команду, чтобы открыть parted:
+- Выполните команду ниже, чтобы открыть parted:
 ```cmd
 parted /dev/block/sda
 ```
