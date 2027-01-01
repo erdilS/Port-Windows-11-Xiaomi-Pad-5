@@ -24,7 +24,7 @@
 >
 > [**Руководство по переустановке**](reinstall-ru.md)
 >
-> [**Руководство по обновлению**](update-ru.md)
+> [**Руководство по обновлению**](https://github.com/Kumar-Jy/Windows-in-NABU-Without-PC/blob/main/guide/Russian/DriverUpdate-ru.md)
 >
 > **ОБНОВЛЕНИЕ ВОЗМОЖНО ТОЛЬКО С ПОМОЩЬЮ WININSTALLER И ЗАЙМЕТ 3,5 ЧАСА. УБЕДИТЕСЬ, ЧТО ВАША БАТАРЕЯ ЗАРЯЖЕНА.**
 >

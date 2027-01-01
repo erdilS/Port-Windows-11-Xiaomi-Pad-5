@@ -41,7 +41,7 @@ winget install Google.PlatformTools
 adb reboot bootloader
 ```
 > [!NOTE]
-> Если ваше устройство не определяется в fastboot или recovery, вам необходимо установить драйверы USB с помощью [этого](troubleshooting-ru.md#device-is-not-recognized-in-fastboot-or-recovery) гайда.
+> Если ваше устройство не определяется в fastboot или recovery, вам необходимо установить драйверы USB с помощью [этого](troubleshooting-ru.md#device-not-recognized-ru) гайда.
 
 
 ### Загрузка в модифицированный recovery
