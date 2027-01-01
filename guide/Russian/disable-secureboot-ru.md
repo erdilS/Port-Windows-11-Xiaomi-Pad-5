@@ -19,7 +19,7 @@
 - [```Образ UEFI с отключённым Secure Boot```](https://github.com/remtrik-stuff/MiPad5-Windows-Releases/releases/download/2611.21/XiaomiPad5.UEFI-v2611.21_nSB.img)
 
 ## Плюсы и минусы SecureBoot
-> По умолчанию, SecureBoot включен в этом гайде
+> По умолчанию SecureBoot включен в этом гайде
 
 ##### Плюсы и минусы SecureBoot
 - [x] Отсутствие водяного знака на рабочем столе
@@ -53,13 +53,13 @@ fastboot boot путь\к\recovery.img
 ```
 
 #### Активируйте режим mass storage
-> После того как Xiaomi Pad 5 загрузится в модифицированный recovery выполните команду
+> После того как Xiaomi Pad 5 загрузится в модифицированный recovery, выполните команду
 ```cmd
 adb shell msc
 ```
 
 #### Запустите диспетчер дисков Windows
-> Как только Xiaomi Pad 5 будет обнаружен как диск выполните команду
+> Как только Xiaomi Pad 5 будет обнаружен как диск, выполните команду
 ```cmd
 diskpart
 ```
