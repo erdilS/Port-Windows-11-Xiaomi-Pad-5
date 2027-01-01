@@ -88,7 +88,7 @@ DualBootKernelPatcher\bin\Windows\DualBootKernelPatcher-x86_64.exe kernel nabu.f
 magiskboot repack boot.img
 ```
 
-### Перезагрузка в режиме fastboot
+### Перезагрузка в режим fastboot
 ```cmd
 adb reboot bootloader
 ```

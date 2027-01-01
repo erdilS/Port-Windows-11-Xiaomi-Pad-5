@@ -17,7 +17,7 @@
   
 - [```Android platform tools```](troubleshooting-ru.md#adb-fastboot-not-recognized-ru)
 
-### Перезагрузите в **fastboot**
+### Перезагрузите планшет в **fastboot**
 - Загрузите планшет в **fastboot**, удерживая кнопку **громкости вниз** во время перезагрузки
 
 - Подключите его к ПК/ноутбуку с помощью кабеля
